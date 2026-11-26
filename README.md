@@ -392,10 +392,10 @@ By combining **advanced Python analysis, Feature Engineering, financial calculat
 
 # 🤝 Connect With Me
 
-### **Nirav Trivedi**
+### **Raval Vishnu**
 **Data Analyst | Python | Power BI | SQL | Excel**
 
-📧 **Email:** niravtrivedi069@gmail.com  
+📧 **Email:** ravalvishnu5433@gmail.com  
 
 💼 [LinkedIn](linkedin.com/in/raval-vishnu-714b75298)  
 🐙 [GitHub](https://github.com/raval5433) 
